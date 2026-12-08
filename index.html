@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vajrox Games | Independent Android Mobile Game Studio</title>
+  <meta name="description" content="Vajrox Games is an independent mobile game studio in Guwahati, India, building and publishing original games for Android.">
+  <link rel="canonical" href="https://vajrox.in/">
+  <meta name="google-site-verification" content="c221GVoYPBNqQm0kCRIOe36hnATMJOWfyvyWgxEz9e8">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+  <link rel="apple-touch-icon" href="favicon-192.png">
+  <meta name="theme-color" content="#000F09">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vajrox Games">
+  <meta property="og:title" content="Vajrox Games | Independent Android Mobile Game Studio">
+  <meta property="og:description" content="Independent mobile game studio based in Guwahati, Assam, focused on designing and building original Android games.">
+  <meta property="og:url" content="https://vajrox.in/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Vajrox Games | Independent Android Mobile Game Studio">
+  <meta name="twitter:description" content="Independent mobile game studio based in Guwahati, Assam, focused on designing and building original Android games.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tomorrow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="header-brand" href="index.html" aria-label="Vajrox Games Home">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="60" height="60" rx="18" fill="#2DF4A1"/>
+        <path d="M12 24C12 19.5817 15.5817 16 20 16H44C48.4183 16 52 19.5817 52 24V38C52 43.5228 47.5228 48 42 48H37.5L32 41.5L26.5 48H22C16.4772 48 12 43.5228 12 38V24Z" fill="#000F09"/>
+        <path d="M21 24H25V28H29V32H25V36H21V32H17V28H21V24Z" fill="#2DF4A1"/>
+        <path d="M28.5 21H31.2L32 23.8L32.8 21H35.5L33 27.5H31L28.5 21Z" fill="#2DF4A1"/>
+        <circle cx="43.5" cy="27" r="2.8" fill="#2DF4A1"/>
+        <circle cx="38.5" cy="32" r="2.8" fill="#2DF4A1"/>
+        <circle cx="43.5" cy="37" r="2.8" fill="#2DF4A1"/>
+      </svg>
+      <span class="brand-wordmark">
+        <span class="brand-wordmark__main">VAJRO<span class="brand-wordmark__accent">X</span></span>
+        <span class="brand-wordmark__sub">Games</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a class="nav-link is-active" href="index.html" aria-current="page">
+        <span class="nav-link__text">Home</span>
+        <span class="nav-link__clone" aria-hidden="true">Home</span>
+      </a>
+      <a class="nav-link" href="about.html">
+        <span class="nav-link__text">About</span>
+        <span class="nav-link__clone" aria-hidden="true">About</span>
+      </a>
+      <a class="nav-link" href="games.html">
+        <span class="nav-link__text">Games</span>
+        <span class="nav-link__clone" aria-hidden="true">Games</span>
+      </a>
+      <a class="nav-link" href="contact.html">
+        <span class="nav-link__text">Contact</span>
+        <span class="nav-link__clone" aria-hidden="true">Contact</span>
+      </a>
+      <a class="nav-link" href="privacy-policy.html">
+        <span class="nav-link__text">Privacy</span>
+        <span class="nav-link__clone" aria-hidden="true">Privacy</span>
+      </a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-status-pill" href="games.html">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>First Game In Dev</span>
+      </a>
+      <button class="menu-toggle" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="8" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer__top">
+        <span class="brand-wordmark__main">VAJRO<span class="brand-wordmark__accent">X</span></span>
+        <button class="menu-toggle" type="button" data-menu-close aria-label="Close navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile links">
+        <a class="mobile-drawer__link is-active" href="index.html" aria-current="page">Home <span>01</span></a>
+        <a class="mobile-drawer__link" href="about.html">About <span>02</span></a>
+        <a class="mobile-drawer__link" href="games.html">Games <span>03</span></a>
+        <a class="mobile-drawer__link" href="contact.html">Contact <span>04</span></a>
+        <a class="mobile-drawer__link" href="privacy-policy.html">Privacy Policy <span>05</span></a>
+        <a class="mobile-drawer__link" href="terms.html">Terms of Use <span>06</span></a>
+      </nav>
+    </div>
+    <div class="mobile-drawer__meta">
+      <span>Vajrox Games · Guwahati, Assam</span>
+      <a href="mailto:bajrangipanjiyar43@gmail.com">bajrangipanjiyar43@gmail.com</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero Banner -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-top-row">
+          <h1 id="hero-title" class="hero-headline">
+            <span class="hero-line">Small Studio</span>
+            <span class="hero-line hero-line--indent-1">Building</span>
+            <span class="hero-line hero-line--indent-2">Android <span class="hero-accent">Games</span></span>
+          </h1>
+
+          <ul class="hero-capabilities" aria-label="Studio focus areas">
+            <li>Mobile Game Design</li>
+            <li>Android Development</li>
+            <li>Touchscreen Controls</li>
+            <li>Google Play Releases</li>
+          </ul>
+        </div>
+
+        <div class="hero-bottom-row">
+          <div class="hero-copy-block">
+            <p class="text-lead">
+              Vajrox Games is an independent mobile game studio in Guwahati, India. We design, code, and test original games built specifically for Android devices.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-cyber" href="games.html">
+                <span class="btn-cyber__face">
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M16 0H7L0 10V44L7 54H16V0Z" fill="#2DF4A1"/>
+                  </svg>
+                  <span class="btn-cyber__label">Our First Game</span>
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M0 0H9L16 10V44L9 54H0V0Z" fill="#2DF4A1"/>
+                  </svg>
+                </span>
+                <span class="btn-cyber__frame" aria-hidden="true">
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                    <path d="M16 0.75H7L0.75 10V44L7 53.25H16" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="btn-cyber__frame-mid"></span>
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                    <path d="M0 0.75H9L15.25 10V44L9 53.25H0" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                </span>
+              </a>
+
+              <a class="btn-cyber btn-cyber--outline" href="about.html">
+                <span class="btn-cyber__face">
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M16 0.75H7L0.75 10V44L7 53.25H16V0.75Z" fill="rgba(0,15,9,0.9)"/>
+                    <path d="M16 0.75H7L0.75 10V44L7 53.25H16" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="btn-cyber__label">About Studio</span>
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M0 0.75H9L15.25 10V44L9 53.25H0V0.75Z" fill="rgba(0,15,9,0.9)"/>
+                    <path d="M0 0.75H9L15.25 10V44L9 53.25H0" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                </span>
+                <span class="btn-cyber__frame" aria-hidden="true">
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                    <path d="M16 0.75H7L0.75 10V44L7 53.25H16" fill="none" stroke="#2DF4A1" stroke-opacity="0.5" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="btn-cyber__frame-mid"></span>
+                  <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                    <path d="M0 0.75H9L15.25 10V44L9 53.25H0" fill="none" stroke="#2DF4A1" stroke-opacity="0.5" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-artwork-panel" aria-label="Vajrox Games Android studio graphic">
+            <div class="hero-artwork-meta">
+              <span>Target: Android OS</span>
+              <span class="text-mint">Stage: In Development</span>
+            </div>
+            <svg viewBox="0 0 420 185" fill="none" role="img" aria-label="Geometric wireframe graphic of an Android mobile device and isometric game geometry">
+              <rect x="8" y="8" width="404" height="169" rx="12" fill="#000F09" stroke="#2E3A35"/>
+              <path d="M18 144H402" stroke="#2E3A35" stroke-dasharray="4 4"/>
+              <path d="M52 24V162M152 24V162M268 24V162M368 24V162" stroke="#1C2924" stroke-width="1"/>
+              <!-- Wireframe Mobile Handset -->
+              <rect x="108" y="34" width="204" height="114" rx="18" fill="#041910" stroke="#2DF4A1" stroke-width="2"/>
+              <rect x="122" y="46" width="176" height="90" rx="8" fill="#000F09" stroke="#2E3A35"/>
+              <circle cx="115" cy="91" r="3" fill="#2DF4A1"/>
+              <rect x="302" y="76" width="3" height="30" rx="1.5" fill="#2DF4A1"/>
+              <!-- Geometric Play Prism Inside Handset -->
+              <polygon points="210,60 242,78 242,106 210,124 178,106 178,78" fill="#2DF4A1" fill-opacity="0.12" stroke="#2DF4A1" stroke-width="1.5"/>
+              <polygon points="203,80 225,92 203,104" fill="#2DF4A1"/>
+              <!-- Corner Crosshairs -->
+              <path d="M24 24H40M24 24V40" stroke="#2DF4A1" stroke-width="1.5"/>
+              <path d="M396 24H380M396 24V40" stroke="#2DF4A1" stroke-width="1.5"/>
+              <path d="M24 160H40M24 160V144" stroke="#2DF4A1" stroke-width="1.5"/>
+              <path d="M396 160H380M396 160V144" stroke="#2DF4A1" stroke-width="1.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="banner-bottom-edge" aria-hidden="true">
+        <svg viewBox="0 0 1440 20" preserveAspectRatio="none">
+          <polygon points="0,20 0,2 680,14 720,18 760,14 1440,2 1440,20" fill="#2DF4A1"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Marquee Strip -->
+    <section class="marquee-band" aria-label="Studio focus marquee">
+      <p class="sr-only">Game Development, Mobile Games, Android, Indie Studio, Vajrox Games, Guwahati India</p>
+      <div class="marquee-row" aria-hidden="true">
+        <div class="marquee-group">
+          <span class="marquee-text">Game Development</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text">Mobile Games</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text">Android</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text">Indie Studio</span>
+          <span class="marquee-sep"></span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-text">Game Development</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text">Mobile Games</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text">Android</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text">Indie Studio</span>
+          <span class="marquee-sep"></span>
+        </div>
+      </div>
+
+      <div class="marquee-row marquee-row--reverse" aria-hidden="true">
+        <div class="marquee-group">
+          <span class="marquee-text marquee-text--stroke">Vajrox Games</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text marquee-text--stroke">Google Play</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text marquee-text--stroke">Guwahati India</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text marquee-text--stroke">Original Titles</span>
+          <span class="marquee-sep"></span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-text marquee-text--stroke">Vajrox Games</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text marquee-text--stroke">Google Play</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text marquee-text--stroke">Guwahati India</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-text marquee-text--stroke">Original Titles</span>
+          <span class="marquee-sep"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Short About Teaser -->
+    <section class="section-pad" aria-labelledby="about-teaser-heading">
+      <div class="container split-layout">
+        <div class="masked-panel" data-reveal>
+          <div class="masked-panel__header">
+            <span>Studio Profile</span>
+            <span class="status-tag">Guwahati, Assam</span>
+          </div>
+          <svg viewBox="0 0 460 250" fill="none" role="img" aria-label="Abstract geometric studio diagram showing Vajrox Games registered details">
+            <rect x="12" y="12" width="436" height="226" rx="10" fill="#000F09" stroke="#2E3A35"/>
+            <path d="M12 66H448" stroke="#2E3A35"/>
+            <text x="32" y="45" fill="#2DF4A1" font-family="Tomorrow, sans-serif" font-size="14" font-weight="600">VAJROX GAMES</text>
+            <text x="320" y="45" fill="#B0B5B3" font-family="Tomorrow, sans-serif" font-size="12">PROPRIETORSHIP</text>
+
+            <polygon points="105,102 152,128 152,182 105,208 58,182 58,128" fill="#2DF4A1" fill-opacity="0.1" stroke="#2DF4A1" stroke-width="1.5"/>
+            <path d="M84 134H99L105 157L111 134H126L111 174H99L84 134Z" fill="#2DF4A1"/>
+
+            <text x="184" y="114" fill="#949A98" font-family="Tomorrow, sans-serif" font-size="11">FOUNDER</text>
+            <text x="184" y="135" fill="#FFFFFF" font-family="Tomorrow, sans-serif" font-size="16" font-weight="700">BAJRANGI PANJIYAR</text>
+
+            <text x="184" y="166" fill="#949A98" font-family="Tomorrow, sans-serif" font-size="11">UDYAM REGISTRATION</text>
+            <text x="184" y="187" fill="#2DF4A1" font-family="Tomorrow, sans-serif" font-size="15" font-weight="600">UDYAM-AS-03-0106461</text>
+
+            <text x="184" y="216" fill="#B0B5B3" font-family="Tomorrow, sans-serif" font-size="12">Tarun Nagar, Guwahati, Assam 781005</text>
+          </svg>
+        </div>
+
+        <div data-reveal>
+          <div class="section-header" style="margin-bottom: 1.75rem;">
+            <span class="section-eyebrow">
+              <span>About The Studio</span>
+              <svg class="eyebrow-icon" viewBox="0 0 54 14" fill="none" aria-hidden="true">
+                <line x1="0" y1="7" x2="28" y2="7" stroke="#2DF4A1" stroke-width="2"/>
+                <rect x="30" y="3" width="8" height="8" fill="#2DF4A1"/>
+                <rect x="42" y="3" width="8" height="8" stroke="#2DF4A1" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <h2 id="about-teaser-heading" class="display-4">Independent Android Game Development</h2>
+          </div>
+
+          <p class="text-lead" style="margin-bottom: 1.15rem;">
+            Vajrox Games is a solo-run proprietorship studio founded by Bajrangi Panjiyar in Guwahati, Assam. We are registered under Udyam (UDYAM-AS-03-0106461) and focused on developing original mobile games for Android.
+          </p>
+          <p class="text-body" style="margin-bottom: 2rem;">
+            Instead of rushing out unfinished titles, we are putting our time into building one solid first release from the ground up with clean mechanics and reliable performance.
+          </p>
+
+          <a class="btn-cyber" href="about.html">
+            <span class="btn-cyber__face">
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M16 0H7L0 10V44L7 54H16V0Z" fill="#2DF4A1"/>
+              </svg>
+              <span class="btn-cyber__label">Read Our Story</span>
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 0H9L16 10V44L9 54H0V0Z" fill="#2DF4A1"/>
+              </svg>
+            </span>
+            <span class="btn-cyber__frame" aria-hidden="true">
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                <path d="M16 0.75H7L0.75 10V44L7 53.25H16" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <span class="btn-cyber__frame-mid"></span>
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                <path d="M0 0.75H9L15.25 10V44L9 53.25H0" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- What We Do -->
+    <section class="section-pad" aria-labelledby="what-we-do-heading" style="border-top: 1px solid var(--g600);">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">
+            <span>What We Do</span>
+            <svg class="eyebrow-icon" viewBox="0 0 54 14" fill="none" aria-hidden="true">
+              <line x1="0" y1="7" x2="28" y2="7" stroke="#2DF4A1" stroke-width="2"/>
+              <rect x="30" y="3" width="8" height="8" fill="#2DF4A1"/>
+              <rect x="42" y="3" width="8" height="8" stroke="#2DF4A1" stroke-width="1.5"/>
+            </svg>
+          </span>
+          <h2 id="what-we-do-heading" class="display-4">Core Studio Work</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="glass-card" data-reveal>
+            <div class="card-head">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  <path d="M14 17.5h7M17.5 14v7"/>
+                </svg>
+              </span>
+              <h3 class="heading-4 text-uppercase">Game Design</h3>
+            </div>
+            <p class="text-body">
+              Designing core game rules, level flow, and touch interfaces made for comfortable one-handed or two-thumb mobile play.
+            </p>
+            <ul class="checklist">
+              <li>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 10 8 14 16 6"/></svg>
+                <span>Clear rules and short mobile sessions</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 10 8 14 16 6"/></svg>
+                <span>Readable menus on phone screens</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="glass-card" data-reveal>
+            <div class="card-head">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="8 7 3 12 8 17"/>
+                  <polyline points="16 7 21 12 16 17"/>
+                  <line x1="13.5" y1="5" x2="10.5" y2="19"/>
+                </svg>
+              </span>
+              <h3 class="heading-4 text-uppercase">Game Development</h3>
+            </div>
+            <p class="text-body">
+              Building gameplay logic, UI, audio, and physics in-house, then testing frame rates and memory usage on real Android phones.
+            </p>
+            <ul class="checklist">
+              <li>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 10 8 14 16 6"/></svg>
+                <span>Responsive input and stable frame pacing</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 10 8 14 16 6"/></svg>
+                <span>Reasonable download size and battery use</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="glass-card" data-reveal>
+            <div class="card-head">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="6,4 20,12 6,20"/>
+                </svg>
+              </span>
+              <h3 class="heading-4 text-uppercase">Publishing on Google Play</h3>
+            </div>
+            <p class="text-body">
+              Handling release preparation, Android app bundle signing, data safety disclosures, and post-launch maintenance on Google Play.
+            </p>
+            <ul class="checklist">
+              <li>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 10 8 14 16 6"/></svg>
+                <span>Store listings and transparent policies</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 10 8 14 16 6"/></svg>
+                <span>Direct email support for players</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="section-pad" aria-labelledby="games-heading" style="border-top: 1px solid var(--g600);">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">
+            <span>Games</span>
+            <svg class="eyebrow-icon" viewBox="0 0 54 14" fill="none" aria-hidden="true">
+              <line x1="0" y1="7" x2="28" y2="7" stroke="#2DF4A1" stroke-width="2"/>
+              <rect x="30" y="3" width="8" height="8" fill="#2DF4A1"/>
+              <rect x="42" y="3" width="8" height="8" stroke="#2DF4A1" stroke-width="1.5"/>
+            </svg>
+          </span>
+          <h2 id="games-heading" class="display-4">What We Are Building</h2>
+        </div>
+
+        <article class="game-showcase" data-reveal>
+          <div class="game-art-frame">
+            <div class="hero-artwork-meta" style="margin-bottom: 0;">
+              <span>Project 01</span>
+              <span class="status-tag">In Development</span>
+            </div>
+
+            <svg viewBox="0 0 360 180" fill="none" role="img" aria-label="Wireframe illustration representing Vajrox Games first Android title in development">
+              <circle cx="180" cy="90" r="66" stroke="#2DF4A1" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+              <circle cx="180" cy="90" r="44" stroke="#2DF4A1" stroke-opacity="0.4"/>
+              <rect x="92" y="42" width="176" height="96" rx="14" fill="#000F09" stroke="#2DF4A1" stroke-width="1.75"/>
+              <rect x="104" y="52" width="152" height="76" rx="6" stroke="#2E3A35"/>
+              <path d="M135 90H225M180 65V115" stroke="#2DF4A1" stroke-opacity="0.3"/>
+              <polygon points="180,68 202,90 180,112 158,90" fill="#2DF4A1" fill-opacity="0.18" stroke="#2DF4A1" stroke-width="1.5"/>
+            </svg>
+
+            <div class="hero-artwork-meta" style="margin-bottom: 0;">
+              <span>Platform: Android</span>
+              <span>No Title Released Yet</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="status-tag" style="margin-bottom: 1rem;">Status: In Development</span>
+            <h3 class="heading-2 text-uppercase" style="margin-bottom: 1rem;">First Title in Development</h3>
+            <p class="text-lead" style="margin-bottom: 1rem;">
+              Our first Android mobile game is currently in development at Vajrox Games. No game has been published yet.
+            </p>
+            <p class="text-body">
+              Once core gameplay and testing milestones are complete, we will share the official title, screenshots, and Google Play release details on our Games page.
+            </p>
+
+            <div class="spec-row">
+              <span class="spec-chip">Target: Android</span>
+              <span class="spec-chip">Distribution: Google Play</span>
+              <span class="spec-chip">Status: Pre-Release</span>
+            </div>
+
+            <a class="btn-cyber" href="games.html">
+              <span class="btn-cyber__face">
+                <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M16 0H7L0 10V44L7 54H16V0Z" fill="#2DF4A1"/>
+                </svg>
+                <span class="btn-cyber__label">View Games Page</span>
+                <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M0 0H9L16 10V44L9 54H0V0Z" fill="#2DF4A1"/>
+                </svg>
+              </span>
+              <span class="btn-cyber__frame" aria-hidden="true">
+                <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                  <path d="M16 0.75H7L0.75 10V44L7 53.25H16" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                </svg>
+                <span class="btn-cyber__frame-mid"></span>
+                <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                  <path d="M0 0.75H9L15.25 10V44L9 53.25H0" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="section-pad" aria-labelledby="how-we-work-heading" style="border-top: 1px solid var(--g600);">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">
+            <span>How We Work</span>
+            <svg class="eyebrow-icon" viewBox="0 0 54 14" fill="none" aria-hidden="true">
+              <line x1="0" y1="7" x2="28" y2="7" stroke="#2DF4A1" stroke-width="2"/>
+              <rect x="30" y="3" width="8" height="8" fill="#2DF4A1"/>
+              <rect x="42" y="3" width="8" height="8" stroke="#2DF4A1" stroke-width="1.5"/>
+            </svg>
+          </span>
+          <h2 id="how-we-work-heading" class="display-4">Three Simple Steps</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="process-card" data-reveal>
+            <div>
+              <div class="step-progress" style="margin-bottom: 1.5rem;">
+                <span>01</span>
+                <span class="step-progress__line" aria-hidden="true">
+                  <span class="step-progress__fill" style="width: 34%;"></span>
+                </span>
+                <span class="step-progress__total">03</span>
+              </div>
+              <h3 class="heading-3 text-uppercase" style="margin-bottom: 0.75rem;">Idea</h3>
+              <p class="text-body">
+                Start with a focused gameplay mechanic and test a simple prototype on an Android screen before expanding content.
+              </p>
+            </div>
+            <span class="text-mint" style="font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;">Concept &amp; Prototype</span>
+          </article>
+
+          <article class="process-card" data-reveal>
+            <div>
+              <div class="step-progress" style="margin-bottom: 1.5rem;">
+                <span>02</span>
+                <span class="step-progress__line" aria-hidden="true">
+                  <span class="step-progress__fill" style="width: 67%;"></span>
+                </span>
+                <span class="step-progress__total">03</span>
+              </div>
+              <h3 class="heading-3 text-uppercase" style="margin-bottom: 0.75rem;">Build</h3>
+              <p class="text-body">
+                Write clean game code, craft UI and audio, and check frame timing and stability across different Android screen sizes.
+              </p>
+            </div>
+            <span class="text-mint" style="font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;">Code, Art &amp; Testing</span>
+          </article>
+
+          <article class="process-card" data-reveal>
+            <div>
+              <div class="step-progress" style="margin-bottom: 1.5rem;">
+                <span>03</span>
+                <span class="step-progress__line" aria-hidden="true">
+                  <span class="step-progress__fill" style="width: 100%;"></span>
+                </span>
+                <span class="step-progress__total">03</span>
+              </div>
+              <h3 class="heading-3 text-uppercase" style="margin-bottom: 0.75rem;">Release</h3>
+              <p class="text-body">
+                Verify store compliance and privacy documentation, publish on Google Play, and respond directly to player feedback.
+              </p>
+            </div>
+            <span class="text-mint" style="font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;">Google Play &amp; Support</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-pad" aria-labelledby="faq-heading" style="border-top: 1px solid var(--g600);">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">
+            <span>Frequently Asked</span>
+            <svg class="eyebrow-icon" viewBox="0 0 54 14" fill="none" aria-hidden="true">
+              <line x1="0" y1="7" x2="28" y2="7" stroke="#2DF4A1" stroke-width="2"/>
+              <rect x="30" y="3" width="8" height="8" fill="#2DF4A1"/>
+              <rect x="42" y="3" width="8" height="8" stroke="#2DF4A1" stroke-width="1.5"/>
+            </svg>
+          </span>
+          <h2 id="faq-heading" class="display-4">Studio &amp; Support FAQ</h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item is-open" data-reveal>
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="faq-panel-1">
+                <span class="faq-trigger__left">
+                  <span class="icon-pill" aria-hidden="true">01</span>
+                  <span class="faq-trigger__title">What is Vajrox Games?</span>
+                </span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="8" x2="13" y2="8"/>
+                    <line class="faq-icon-vert" x1="8" y1="3" x2="8" y2="13"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  Vajrox Games is an independent mobile game studio founded by Bajrangi Panjiyar. It operates as a registered proprietorship in Tarun Nagar, Guwahati, Assam 781005, India (Udyam registration UDYAM-AS-03-0106461).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+                <span class="faq-trigger__left">
+                  <span class="icon-pill" aria-hidden="true">02</span>
+                  <span class="faq-trigger__title">Have you released any games yet?</span>
+                </span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="8" x2="13" y2="8"/>
+                    <line class="faq-icon-vert" x1="8" y1="3" x2="8" y2="13"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  Not yet. Our first Android title is currently in development. Details and release links will be posted on the Games page once it is ready.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+                <span class="faq-trigger__left">
+                  <span class="icon-pill" aria-hidden="true">03</span>
+                  <span class="faq-trigger__title">Which platforms do you build for?</span>
+                </span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="8" x2="13" y2="8"/>
+                    <line class="faq-icon-vert" x1="8" y1="3" x2="8" y2="13"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  Our focus is developing and publishing mobile games for Android through Google Play.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+                <span class="faq-trigger__left">
+                  <span class="icon-pill" aria-hidden="true">04</span>
+                  <span class="faq-trigger__title">How can I contact player support?</span>
+                </span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="8" x2="13" y2="8"/>
+                    <line class="faq-icon-vert" x1="8" y1="3" x2="8" y2="13"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  You can reach us directly by email at <a class="text-mint" href="mailto:bajrangipanjiyar43@gmail.com">bajrangipanjiyar43@gmail.com</a> or by phone at <a class="text-mint" href="tel:+919365520395">+91 9365520395</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-5">
+                <span class="faq-trigger__left">
+                  <span class="icon-pill" aria-hidden="true">05</span>
+                  <span class="faq-trigger__title">Where can I read your Privacy Policy?</span>
+                </span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="8" x2="13" y2="8"/>
+                    <line class="faq-icon-vert" x1="8" y1="3" x2="8" y2="13"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  Our full <a class="text-mint" href="privacy-policy.html">Privacy Policy</a> covers mobile game analytics, crash diagnostics, third-party Google services, children's privacy, and data deletion requests.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-6">
+                <span class="faq-trigger__left">
+                  <span class="icon-pill" aria-hidden="true">06</span>
+                  <span class="faq-trigger__title">How do I request data deletion?</span>
+                </span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="8" x2="13" y2="8"/>
+                    <line class="faq-icon-vert" x1="8" y1="3" x2="8" y2="13"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  Visit our <a class="text-mint" href="data-deletion.html">Data Deletion</a> page or send an email to <a class="text-mint" href="mailto:bajrangipanjiyar43@gmail.com">bajrangipanjiyar43@gmail.com</a> with the subject line "Data Deletion Request" and we will review and handle your request promptly.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-glow-left" aria-hidden="true"></div>
+    <div class="footer-glow-right" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="footer-top-notch">
+        <div class="footer-meta-bar">
+          <span>Android Mobile Game Studio</span>
+          <span class="footer-meta-bar__studio">Vajrox Games</span>
+          <span>Guwahati, Assam, India</span>
+        </div>
+      </div>
+
+      <div class="footer-cta" data-reveal>
+        <span class="section-eyebrow">
+          <span>Need Support Or Business Info</span>
+          <svg class="eyebrow-icon" viewBox="0 0 54 14" fill="none" aria-hidden="true">
+            <line x1="0" y1="7" x2="28" y2="7" stroke="#2DF4A1" stroke-width="2"/>
+            <rect x="30" y="3" width="8" height="8" fill="#2DF4A1"/>
+            <rect x="42" y="3" width="8" height="8" stroke="#2DF4A1" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <h2 class="display-3">Get In Touch</h2>
+        <p class="text-lead" style="max-width: 560px;">
+          For player support, Google Play inquiries, or privacy requests, contact Bajrangi Panjiyar directly.
+        </p>
+        <div class="hero-actions" style="justify-content: center;">
+          <a class="btn-cyber" href="contact.html">
+            <span class="btn-cyber__face">
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M16 0H7L0 10V44L7 54H16V0Z" fill="#2DF4A1"/>
+              </svg>
+              <span class="btn-cyber__label">Contact Page</span>
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 0H9L16 10V44L9 54H0V0Z" fill="#2DF4A1"/>
+              </svg>
+            </span>
+            <span class="btn-cyber__frame" aria-hidden="true">
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                <path d="M16 0.75H7L0.75 10V44L7 53.25H16" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <span class="btn-cyber__frame-mid"></span>
+              <svg class="btn-cyber__cap" viewBox="0 0 16 54" preserveAspectRatio="none">
+                <path d="M0 0.75H9L15.25 10V44L9 53.25H0" fill="none" stroke="#2DF4A1" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-details-grid">
+        <div>
+          <p class="footer-col-title">Studio Details</p>
+          <p class="text-body" style="margin-bottom: 0.45rem;">Vajrox Games (Proprietorship)</p>
+          <p class="text-muted" style="font-size: 0.92rem; margin-bottom: 0.45rem;">Udyam Registration: UDYAM-AS-03-0106461</p>
+          <p class="text-muted" style="font-size: 0.92rem;">Tarun Nagar, Guwahati, Assam 781005, India</p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Pages</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Contact &amp; Legal</p>
+          <ul class="footer-links">
+            <li><a href="mailto:bajrangipanjiyar43@gmail.com">bajrangipanjiyar43@gmail.com</a></li>
+            <li><a href="tel:+919365520395">+91 9365520395</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="data-deletion.html">Data Deletion</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>© 2026 Vajrox Games</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="data-deletion.html">Data Deletion</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="mailto:bajrangipanjiyar43@gmail.com">bajrangipanjiyar43@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
